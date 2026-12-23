@@ -1070,14 +1070,14 @@
 
 > **涵盖岗位：** AI Engineer、Applied Scientist、Machine Learning Engineer、Software Engineer（AI Platform / Copilot）、Azure AI Solutions Architect、Principal Applied AI Engineer。
 >
-> **面试流程（据公开信息）：** 招聘方初筛 → 技术电话面试（编码 + 少量 ML）→ 4–5 轮现场面试：两轮编码、一轮 ML/AI 深度、一轮 AI 系统设计或底层设计，以及一轮由资深领导主持的 as-appropriate-hire 面试。Azure AI 和 Copilot 岗位会额外增加一轮客户架构面试。
+> **面试流程（据公开信息）：** 招聘方初筛 → 技术电话面试（编码 + 少量 ML）→ 4–5 轮现场面试：两轮编码、一轮 ML/AI 深度、一轮 AI 系统设计或详细设计（low-level design），以及一轮由资深领导主持的 as-appropriate-hire 面试。Azure AI 和 Copilot 岗位会额外增加一轮客户架构面试。
 >
 > **另请准备：** [跨公司通用问题](#各公司常见面试题)中标注了 Microsoft 的题目，涉及 [推理、服务部署与 GPU 性能](#推理服务部署与-gpu-性能-inference-serving-and-gpu-performance)、[RAG 与检索](#rag-与检索-rag-and-retrieval)、[智能体与工具调用](#智能体与工具调用-agents-and-tool-use)、[微调、后训练与对齐](#微调后训练与对齐-fine-tuning-post-training-and-alignment)、[安全、防护与负责任 AI](#安全防护与负责任-ai-safety-security-and-responsible-ai)、[AI 系统设计](#ai-系统设计-ai-system-design)。
 
 #### 编码与数据结构 (Coding and Data Structures)
 
 - 在一个大型查询日志上实现“出现频率最高的 top-k 搜索查询”，然后说说当日志变成跨多台机器的无界数据流时，哪些地方会出问题。
-- 底层设计：为一个智能体宿主的工具调用层勾画类和接口，其中工具可能来自原生代码、OpenAPI 规范或 MCP server。
+- 详细设计（low-level design）：为一个智能体宿主的工具调用层勾画类和接口，其中工具可能来自原生代码、OpenAPI 规范或 MCP server。
   - 答案：[What is MCP (Model Context Protocol)?](https://outcomeschool.com/blog/what-is-mcp-model-context-protocol) 和 [How does Function Calling work in LLMs?](https://outcomeschool.com/blog/how-does-function-calling-work-in-llms)
 
 #### 推理、服务部署与 GPU 性能 (Inference, Serving and GPU Performance)
