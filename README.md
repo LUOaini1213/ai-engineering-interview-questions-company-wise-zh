@@ -11,7 +11,7 @@
 > - 原作者：[Outcome School](https://outcomeschool.com)（Copyright (C) 2026 Outcome School）
 > - 翻译基于原文 commit [`14c0106`](https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise/tree/14c0106e2794bd4d355e6a9145b375a19b912bac)（2026-09-19）
 > - 许可证：原文采用 [Apache License 2.0](LICENSE)，本译本沿用同一许可证
-> - 修改说明：将原文 README 翻译为简体中文；公司名、文章链接标题保持英文；标题附英文原文以便对照；更新目录锚点。其余内容未做增删。
+> - 修改说明：将原文 README 翻译为简体中文；公司名、文章链接标题保持英文；标题附英文原文以便对照；更新目录锚点；顶部横幅图改为引用本仓库内的副本。其余内容未做增删。
 >
 > 如有翻译不准确之处，请以英文原文为准，欢迎提 Issue / PR 指正。原文会持续更新，最新内容请查看原仓库。
 
@@ -755,7 +755,7 @@
 
 - 你在数万张 GPU 上训练，硬件故障不断。如何保持较高的 goodput（有效吞吐）？
 - 一个大型预训练任务在中途出现 loss 尖峰。讲讲你的调试过程。
-- 为网络规模的预训练语料设计一个去重流水线。它必须以流式处理的方式运行。
+- 为 Web 规模的预训练语料设计一个去重流水线。它必须以流式处理的方式运行。
 
 #### AI 系统设计 (AI System Design)
 
@@ -937,7 +937,7 @@
   - 答案：[Encoder vs Decoder in Transformers](https://outcomeschool.com/blog/encoder-vs-decoder-in-transformers)
 - GLM-4.5 是一个总参数 355B、激活参数 32B 的 MoE。解释其中的经济账：这种划分带来了什么好处，又有什么代价？
   - 答案：[Mixture of Experts Explained](https://outcomeschool.com/blog/mixture-of-experts)
-- 用 PyTorch 实现一个 top-k MoE 路由器。然后对比基于辅助损失的负载均衡与无损失方法。
+- 用 PyTorch 实现一个 top-k MoE 路由器。然后对比基于辅助损失的负载均衡与无辅助损失（loss-free）的方法。
   - 答案：[Mixture of Experts Explained](https://outcomeschool.com/blog/mixture-of-experts)
 - 什么是多 token 预测（MTP）？为什么要加一个 MTP 层？它在推理时有什么帮助？
 - 从 GLM-130B 开始，GLM 一直是中英双语的。当模型必须同时很好地服务两种语言时，tokenization、数据和评估方面有哪些变化？
@@ -1291,7 +1291,7 @@
 
 #### 评估与可观测性 (Evaluation and Observability)
 
-- 接管率只是一个薄弱的代理指标。你会如何真正衡量一个自动驾驶版本是否比上一个版本更安全？
+- 接管率 (disengagement rate) 只是一个薄弱的代理指标。你会如何真正衡量一个自动驾驶版本是否比上一个版本更安全？
 
 #### 多模态与语音 AI (Multimodal, Speech and Voice AI)
 
@@ -1637,7 +1637,7 @@
 #### 智能体与工具调用 (Agents and Tool Use)
 
 - 你有八个小时从零构建一个编码智能体。描述你会构建什么，更重要的是，你会砍掉什么。
-- Cognition 曾发表过反对多智能体系统的观点，后来又发表了什么才真正有效。请调和这两种立场。
+- Cognition 曾发表过反对多智能体系统的观点，后来又发文说明了哪些做法真正有效。请调和这两种立场。
   - 答案：[Multi-Agent Systems](https://outcomeschool.com/blog/multi-agent-systems) 和 [AI SubAgents](https://outcomeschool.com/blog/ai-subagents)
 - 你的智能体在第一轮中有一半以上的时间都花在寻找相关代码上。你如何解决？
   - 答案：[How does Claude Code work?](https://outcomeschool.com/blog/how-does-claude-code-work)
@@ -1977,7 +1977,7 @@
 
 #### 评估与可观测性 (Evaluation and Observability)
 
-- 脱离率 (disengagement rate) 是一个很弱的安全代理指标。你实际会如何衡量 Driver 是否足够安全、可以发布？
+- 接管率 (disengagement rate) 是一个很弱的安全代理指标。你实际会如何衡量 Driver 是否足够安全、可以发布？
 - 你如何构建一个值得信赖、足以作为发布门禁的仿真器？
 - 在发布决策前两天，仿真显示某个场景簇中的急刹车事件增加了 15%。讲讲你会怎么做。
 
